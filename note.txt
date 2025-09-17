@@ -1,0 +1,4 @@
+- format được proto thì cần ex
+npm i -D prettier prettier-plugin-proto
+- thêm này vào .prettier
+"plugins": ["prettier-plugin-proto"],
